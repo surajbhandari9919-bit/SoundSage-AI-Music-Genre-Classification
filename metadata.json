@@ -1,0 +1,6 @@
+{
+  "name": "SoundSage AI: Music Genre Classification",
+  "description": "Deep learning music genre classification using Convolutional Neural Networks and 2D/3D audio spectrograms by Suraj Yallappa Bhandari (Reg No: 8080139).",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
